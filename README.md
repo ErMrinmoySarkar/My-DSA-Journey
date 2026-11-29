@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0695-max-area-of-island) |
+| [2076-process-restricted-friend-requests](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1791-find-center-of-star-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2076-process-restricted-friend-requests) |
 ## Divide and Conquer
 |  |
 | ------- |

@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [2965-find-missing-and-repeated-values](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2965-find-missing-and-repeated-values) |
 | [3360-stone-removal-game](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3360-stone-removal-game) |
 ## Simulation
@@ -341,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0704-binary-search](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0704-binary-search) |
 | [0938-range-sum-of-bst](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0938-range-sum-of-bst) |
+| [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1382-balance-a-binary-search-tree) |
 | [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2817-minimum-absolute-difference-between-elements-with-constraint) |
@@ -544,4 +546,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0169-majority-element) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->

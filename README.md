@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0443-string-compression) |
 | [1202-smallest-string-with-swaps](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -499,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0443-string-compression) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |

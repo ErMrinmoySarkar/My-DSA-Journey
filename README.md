@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0443-string-compression) |
 | [1202-smallest-string-with-swaps](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0059-spiral-matrix-ii) |
 | [2596-check-knight-tour-configuration](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2596-check-knight-tour-configuration) |
 | [3360-stone-removal-game](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0394-decode-string) |
 | [0503-next-greater-element-ii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0503-next-greater-element-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
 |  |
 | ------- |

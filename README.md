@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0443-string-compression) |
 | [1202-smallest-string-with-swaps](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3884-first-matching-character-from-both-ends) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0646-maximum-length-of-pair-chain) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Backtracking
 |  |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0646-maximum-length-of-pair-chain) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1382-balance-a-binary-search-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1382-balance-a-binary-search-tree) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Breadth-First Search

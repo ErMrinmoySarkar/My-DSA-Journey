@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2596-check-knight-tour-configuration](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2596-check-knight-tour-configuration) |
 | [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2817-minimum-absolute-difference-between-elements-with-constraint) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2965-find-missing-and-repeated-values) |
 ## String
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0059-spiral-matrix-ii) |
+| [2295-replace-elements-in-an-array](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2596-check-knight-tour-configuration) |
 | [3360-stone-removal-game](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |

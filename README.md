@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2262-total-appeal-of-a-string](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2965-find-missing-and-repeated-values) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3946-maximum-number-of-items-from-sale-i) |

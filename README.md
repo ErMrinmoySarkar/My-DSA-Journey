@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0572-subtree-of-another-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0652-find-duplicate-subtrees) |
+| [0672-bulb-switcher-ii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0938-range-sum-of-bst) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0089-gray-code) |
 | [0231-power-of-two](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [2965-find-missing-and-repeated-values](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/2965-find-missing-and-repeated-values) |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0965-univalued-binary-tree) |
@@ -577,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ErMrinmoySarkar/My-DSA-Journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Merge Sort
 |  |
